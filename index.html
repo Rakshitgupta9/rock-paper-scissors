@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors Game</title>
+    <link rel="icon" type="image/png" href="icon.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- User Authentication Section -->
+    <div id="auth-section" class="auth-section">
+        <div class="auth-container">
+            <h2>Welcome to Rock Paper Scissors!</h2>
+            <p>Please enter your name to start playing</p>
+            <div class="auth-input-group">
+                <input type="text" id="username-input" placeholder="Enter your name" maxlength="20">
+                <button id="start-btn" onclick="startGame()">Start Game</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Game Section -->
+    <div id="game-section" class="container" style="display: none;">
+        <header>
+            <h1>Rock Paper Scissors</h1>
+            <div class="user-info">
+                <span id="user-display" class="username"></span>
+                <button class="logout-btn" onclick="logout()">
+                    Logout
+                </button>
+            </div>
+        </header>
+
+        <div class="game-section">
+            <div class="game-buttons">
+                <button class="game-btn" onclick="check('rock')">
+                    ✊ Rock
+                </button>
+                <button class="game-btn" onclick="check('paper')">
+                    ✋ Paper
+                </button>
+                <button class="game-btn" onclick="check('scissors')">
+                    ✌️ Scissors
+                </button>
+            </div>
+
+            <!-- Results Display Section -->
+            <div id="results-section" class="results-section" style="display: none;">
+                <div class="moves-display">
+                    <div class="move-card player-move">
+                        <h3>Your Move</h3>
+                        <div id="player-move" class="move-icon"></div>
+                    </div>
+                    <div class="vs-indicator">VS</div>
+                    <div class="move-card computer-move">
+                        <h3>Computer Move</h3>
+                        <div id="computer-move" class="move-icon"></div>
+                    </div>
+                </div>
+                <div class="result-display">
+                    <h2 id="result-text"></h2>
+                </div>
+            </div>
+        </div>
+
+        <div class="score-section">
+            <div class="score-card">
+                <h3>Wins</h3>
+                <span id="winUpdate" class="score-value win">0</span>
+            </div>
+            <div class="score-card">
+                <h3>Losses</h3>
+                <span id="lossUpdate" class="score-value loss">0</span>
+            </div>
+            <div class="score-card">
+                <h3>Ties</h3>
+                <span id="tieUpdate" class="score-value tie">0</span>
+            </div>
+            <div class="score-card">
+                <h3>Win Rate</h3>
+                <span id="winperUpdate" class="score-value win-rate">0</span>%
+            </div>
+        </div>
+
+        <div class="clear-section">
+            <button class="clear-btn" onclick="reset()">
+                Clear Score
+            </button>
+        </div>
+    </div>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>Made by <strong>Rakshit Gupta</strong></p>
+            <p>You can see more about me <a href="https://rakshitgupta9.github.io/Portfolio/" target="_blank"
+                    rel="noopener noreferrer">click here</a></p>
+        </div>
+    </footer>
+</body>
+<script src="script.js"></script>
+
+</html>
